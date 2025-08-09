@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hashing", "Hashing.csproj", "{3BB2E7A3-16A5-46A0-8A3E-82C9BC38E675}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3BB2E7A3-16A5-46A0-8A3E-82C9BC38E675}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BB2E7A3-16A5-46A0-8A3E-82C9BC38E675}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BB2E7A3-16A5-46A0-8A3E-82C9BC38E675}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BB2E7A3-16A5-46A0-8A3E-82C9BC38E675}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {595D6E8F-3165-40AA-9307-E1802212C212}
+	EndGlobalSection
+EndGlobal
